@@ -37,9 +37,9 @@
 $ openssl version
 ```
 
-![screen (1)](captures/screen%20(1).png)
+![screen (1)](captures/screen (1).png)
 
-**Résultat relevé :** `OpenSSL 3.x.x` [À COMPLÉTER : version affichée sur la capture].
+**Résultat relevé :** `OpenSSL 3.2.2` [À COMPLÉTER : version affichée sur la capture].
 
 **Interprétation :** la commande confirme qu'OpenSSL est installé et indique sa version. Cette version doit prendre en charge les commandes `genpkey`, `pkey` et `pkeyutl`, ainsi que les options OAEP et `-pbkdf2` utilisées dans la suite du TP.
 
