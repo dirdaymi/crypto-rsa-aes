@@ -1,6 +1,6 @@
 <div align="center">
 
-![Université Mundiapolis](rapport/logo.png)
+![Université Mundiapolis](logo.png)
 
 # TP3 : Cryptographie RSA et chiffrement hybride RSA–AES
 
